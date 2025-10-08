@@ -1,74 +1,74 @@
-# React + TypeScript + Vite
+# 👋 Hi, I'm Keneni Abebe
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+💻 **Full-Stack Developer** | 🎓 Computer Engineer at AAU (5 Kilo CBTE)  
+✨ Pronouns: she/her  
+📍 Addis Ababa, Ethiopia  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### 🧠 About Me
+Motivated and detail-oriented **Full-Stack Developer** with a strong background in **computer engineering** and hands-on experience building scalable web applications. Passionate about clean code, intuitive design, and developing impactful digital systems.
 
-## React Compiler
+- 🔭 Currently working on: **Fayda Certify Platform** & **ERP/Frappe Customization**
+- 🌱 Learning: **Cloud Infrastructure & Advanced React (Next.js)**
+- 💬 Ask me about: JavaScript, React, Node.js, Express, MongoDB
+- 📫 Reach me: [kenenieta@gmail.com](mailto:kenenieta@gmail.com)
+- ⚡ Fun fact: I love solving real-world problems through code!
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+### 🛠️ Tech Stack
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+**Languages:**  
+`JavaScript` · `TypeScript` · `C++` · `Python` · `Java` · `Dart`
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+**Frontend:**  
+`React` · `Next.js` · `HTML` · `CSS` · `Bootstrap` · `Tailwind CSS`
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+**Backend:**  
+`Node.js` · `Express.js`
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+**Databases:**  
+`MySQL` · `MongoDB`
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+**Tools & Platforms:**  
+`Git` · `Frappe/ERPNext` · `REST APIs` · `Agile Development`
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-"# keni-git" 
+### 🚀 Featured Projects
+
+#### 🪪 Fayda Certify Platform
+Web platform for verifying employment and examination officers using **Fayda National ID integration**.  
+🛠️ *React, Node.js, Express, MongoDB*
+
+#### 🏨 Hotel Management System
+Full-stack app for hotel room booking, billing, and staff management.  
+🛠️ *React, Node.js, MySQL, Tailwind CSS*
+
+#### ⚙️ ERP/Frappe Customization
+Enhanced ERPNext modules to automate workflows and improve UI.  
+
+#### 🌐 NID Website Upgrade
+Redesigned and optimized the National ID Ethiopia website using **React + Tailwind CSS**.
+
+---
+
+### 🏅 Certifications
+- Aviatrix Multi-Cloud Networking Certification
+
+---
+
+### 📊 GitHub Stats
+
+![Keneni's GitHub stats](https://github-readme-stats.vercel.app/api?username=keni-git&show_icons=true&theme=tokyonight)  
+![GitHub Streak](https://streak-stats.demolab.com/?user=keni-git&theme=tokyonight)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=keni-git&layout=compact&theme=tokyonight)
+
+---
+
+### 🌐 Connect with Me
+📧 [Email](mailto:kenenieta@gmail.com)  
+💼 [LinkedIn](#) — *(add your link)*  
+🧰 [Portfolio](#) — *(optional)*  
+
