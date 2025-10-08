@@ -69,6 +69,6 @@ Redesigned and optimized the National ID Ethiopia website using **React + Tailwi
 
 ### 🌐 Connect with Me
 📧 [Email](mailto:kenenieta@gmail.com)  
-💼 [LinkedIn](#) — *(add your link)*  
-🧰 [Portfolio](#) — *(optional)*  
+💼 [LinkedIn](#) —  https://www.linkedin.com/in/keneni-abebe-87556b382?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+
 
