@@ -1,19 +1,19 @@
 # 👋 Hi, I'm Keneni Abebe
 
-💻 **Full-Stack Developer** | 🎓 Computer Engineer at AAU (5 Kilo CBTE)  
-✨ Pronouns: she/her  
-📍 Addis Ababa, Ethiopia  
+ **Full-Stack Developer** | 🎓 Computer Engineer at AAU (5 Kilo CBTE)  
+ Pronouns: she/her  
+ Addis Ababa, Ethiopia  
 
 ---
 
-### 🧠 About Me
+###  About Me
 Motivated and detail-oriented **Full-Stack Developer** with a strong background in **computer engineering** and hands-on experience building scalable web applications. Passionate about clean code, intuitive design, and developing impactful digital systems.
 
-- 🔭 Currently working on: **Fayda Certify Platform** & **ERP/Frappe Customization**
-- 🌱 Learning: **Cloud Infrastructure & Advanced React (Next.js)**
-- 💬 Ask me about: JavaScript, React, Node.js, Express, MongoDB
-- 📫 Reach me: [kenenieta@gmail.com](mailto:kenenieta@gmail.com)
-- ⚡ Fun fact: I love solving real-world problems through code!
+-  Currently working on: **Fayda Certify Platform** & **ERP/Frappe Customization**
+-  Learning: **Cloud Infrastructure & Advanced React (Next.js)**
+-  Ask me about: JavaScript, React, Node.js, Express, MongoDB
+-  Reach me: [kenenieta@gmail.com](mailto:kenenieta@gmail.com)
+-  Fun fact: I love solving real-world problems through code!
 
 ---
 
@@ -23,43 +23,43 @@ Motivated and detail-oriented **Full-Stack Developer** with a strong background 
 `JavaScript` · `TypeScript` · `C++` · `Python` · `Java` · `Dart`
 
 **Frontend:**  
-`React` · `Next.js` · `HTML` · `CSS` · `Bootstrap` · `Tailwind CSS`
+`React` · `Next.js` · `HTML` · `CSS`  · `Tailwind CSS`
 
 **Backend:**  
 `Node.js` · `Express.js`
 
 **Databases:**  
-`MySQL` · `MongoDB`
+`MySQL` · `MongoDB` . `postgres`
 
 **Tools & Platforms:**  
-`Git` · `Frappe/ERPNext` · `REST APIs` · `Agile Development`
+`Git` · `Frappe/ERPNext` · `REST APIs` · `Agile Development` . `Figma`
 
 ---
 
-### 🚀 Featured Projects
+###  Featured Projects
 
-#### 🪪 Fayda Certify Platform
+####  Fayda Certify Platform
 Web platform for verifying employment and examination officers using **Fayda National ID integration**.  
 🛠️ *React, Node.js, Express, MongoDB*
 
-#### 🏨 Hotel Management System
+#### Hotel Management System
 Full-stack app for hotel room booking, billing, and staff management.  
-🛠️ *React, Node.js, MySQL, Tailwind CSS*
+ *React, Node.js, MySQL, Tailwind CSS*
 
-#### ⚙️ ERP/Frappe Customization
+####  ERP/Frappe Customization
 Enhanced ERPNext modules to automate workflows and improve UI.  
 
-#### 🌐 NID Website Upgrade
+####  NID Website Upgrade
 Redesigned and optimized the National ID Ethiopia website using **React + Tailwind CSS**.
 
 ---
 
-### 🏅 Certifications
+###  Certifications
 - Aviatrix Multi-Cloud Networking Certification
 
 ---
 
-### 📊 GitHub Stats
+###  GitHub Stats
 
 ![Keneni's GitHub stats](https://github-readme-stats.vercel.app/api?username=keni-git&show_icons=true&theme=tokyonight)  
 ![GitHub Streak](https://streak-stats.demolab.com/?user=keni-git&theme=tokyonight)  
@@ -67,7 +67,7 @@ Redesigned and optimized the National ID Ethiopia website using **React + Tailwi
 
 ---
 
-### 🌐 Connect with Me
+###  Connect with Me
 📧 [Email](mailto:kenenieta@gmail.com)  
 💼 [LinkedIn](#) —  https://www.linkedin.com/in/keneni-abebe-87556b382?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
 
